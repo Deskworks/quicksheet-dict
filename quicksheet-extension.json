@@ -1,0 +1,9 @@
+{
+  "name": "quicksheet-dict",
+  "description": "English dictionary — dict: <word> | dict: syn <word> | dict: ant <word>",
+  "version": "1.0.0",
+  "author": "Deskworks",
+  "prefix": "dict",
+  "entry": "dotnet run --project QuickSheetDict/QuickSheetDict.csproj",
+  "params": []
+}
